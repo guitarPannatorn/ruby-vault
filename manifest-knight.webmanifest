@@ -1,0 +1,1 @@
+{"id": "./", "name": "Ruby Vault", "short_name": "Ruby Vault", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#101524", "theme_color": "#12182a", "icons": [{"src": "icon-knight.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}
