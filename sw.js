@@ -1,4 +1,4 @@
-const CACHE='ruby-vault-v1.0.0';
+const CACHE='ruby-vault-v1.1.0';
 const ASSETS=['./','./index.html','./style.css','./app.js','./icon-ruby.png','./icon-knight.png','./icon-star.png','./manifest-ruby.webmanifest','./manifest-knight.webmanifest','./manifest-star.webmanifest'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)));self.skipWaiting();});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('ruby-vault-')&&k!==CACHE).map(k=>caches.delete(k)))));self.clients.claim();});
